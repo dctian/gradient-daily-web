@@ -1,12 +1,53 @@
-<!doctype html><title>Privacy Policy — Gradient Daily</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{max-width:760px;margin:40px auto;padding:0 20px;font:16px/1.6 -apple-system,Segoe UI,Roboto,sans-serif;color:#1a1a1a;background:#fff}h1{font-size:1.7em}h2{margin-top:1.6em}a{color:#2b6cb0}small{color:#666}@media(prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#7ab7ff}small{color:#999}}</style>
-<h1>Privacy Policy</h1><p><small>Last updated: 10 July 2026</small></p>
-<p>Gradient Daily ("we", "us") runs an educational channel that publishes short videos explaining AI research papers across platforms including YouTube, TikTok, LinkedIn, and X.</p>
-<h2>What this application does</h2><p>Our software publishes <strong>our own original educational videos</strong> to <strong>our own connected social-media accounts</strong>. It is operated solely by us to post our own content.</p>
-<h2>Information we access</h2><ul>
-<li>Via platform APIs (e.g. TikTok Login Kit &amp; Content Posting API, Google/YouTube, LinkedIn, X) we obtain OAuth access tokens for <em>our own</em> connected accounts and basic account/profile information (such as account name/ID) to confirm the connected account and publish content to it.</li>
-<li>We do <strong>not</strong> collect, request, or process personal information from viewers or other users.</li></ul>
-<h2>How we use it</h2><p>Solely to authenticate our own accounts and to upload/publish our own videos. We do not sell, rent, or share any data with third parties.</p>
-<h2>Storage &amp; security</h2><p>Access tokens are stored securely and used only to publish our content.</p>
-<h2>Third-party services</h2><p>Our use of platform APIs is subject to those platforms' own terms and privacy policies (TikTok, Google/YouTube, LinkedIn, X).</p>
-<h2>Data deletion</h2><p>We can revoke access and delete stored tokens at any time. To request deletion, contact us below.</p>
-<h2>Contact</h2><p>david.tian@gmail.com</p>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy Policy — Gradient Daily</title>
+  <style>
+    body{max-width:760px;margin:40px auto;padding:0 20px;font:16px/1.6 -apple-system,Segoe UI,Roboto,sans-serif;color:#1a1a1a;background:#fff}
+    h1{font-size:1.7em}h2{margin-top:1.6em}a{color:#2b6cb0}small{color:#666}
+    @media(prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#7ab7ff}small{color:#999}}
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="Site navigation"><a href="../">Home</a> · <a href="../terms/">Terms of Service</a></nav>
+  <h1>Privacy Policy</h1>
+  <p><small>Last updated: 7 November 2026</small></p>
+  <p>Gradient Daily (OAuth app name: <strong>GradientDaily</strong>; "we", "us") operates an educational research-paper channel and owner-operated content-production software. This policy describes how that software handles information when we connect our own accounts on services such as Google/YouTube, LinkedIn, X, and TikTok.</p>
+
+  <h2>What the application does</h2>
+  <p>We create educational videos and podcasts, upload and schedule our own content, manage thumbnails, descriptions and playlists, review channel performance, and publish and reconcile related social posts and owner comments. The application currently connects only accounts operated by us. Viewers do not need to sign in to this website or authorize our application.</p>
+
+  <h2>Information we access and use</h2>
+  <ul>
+    <li><strong>Account and authorization information:</strong> connected-account identifiers, names and profile information, granted permissions, OAuth access and refresh tokens, and connection status, as needed to authenticate and confirm the destination account.</li>
+    <li><strong>Content and channel information:</strong> our videos, audio, thumbnails, post text, titles, descriptions, tags, playlists, content identifiers, privacy and release settings, upload/processing results, and channel/video statistics or analytics available under the granted permissions.</li>
+    <li><strong>Operational and interaction information:</strong> API responses, errors, timestamps and publishing receipts used to diagnose failures and avoid duplicate uploads or posts. Reading comments to check for an existing owner comment can incidentally expose public comment text, display names and account identifiers; we do not use that information to build viewer profiles.</li>
+  </ul>
+  <p>We use this information to operate, maintain and improve our content-production and publishing workflow. We do not request viewers' passwords or private account access.</p>
+
+  <h2>Composio and other service providers</h2>
+  <p><strong>We use Composio as an integration service for OAuth authorization and authenticated platform API operations.</strong> In its hosted service, Composio stores and uses the connected accounts' OAuth credentials, refreshes tokens where supported, and executes API requests on our behalf. This remains true when we supply our own Google OAuth client rather than use Composio's shared OAuth application.</p>
+  <p>Composio processes the account identifiers, request arguments, content files and metadata, API responses and execution information needed for those operations. Our software receives connection information and API results. Composio may retain execution logs and staged files according to its service policies and project settings; we do not represent the integration as zero-retention or as keeping all credentials and data exclusively on our computer. See <a href="https://composio.dev/privacy">Composio's Privacy Policy</a> and <a href="https://docs.composio.dev/docs/security/token-custody">token-custody documentation</a>.</p>
+  <p>Content and metadata are also processed by the destination platforms to publish and manage our content. Our configured AI services, including Google NotebookLM and OpenAI/OpenRouter, may process selected research materials, our media and content metadata to generate or review content and prepare promotional copy. OAuth credentials are not included in content-generation prompts. Thumbnail handling may use an external image host to make a cover available for a platform to fetch.</p>
+  <p>We do not sell or rent personal information. The service-provider processing described here supports the publishing workflow; it is not a claim that no information is ever shared with third parties.</p>
+
+  <h2>Google and YouTube data</h2>
+  <p>This application uses YouTube API Services. Google's handling of information is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Our use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. We do not use Google API data to train generalized AI models, sell it to data brokers, or use it for personalized advertising.</p>
+
+  <h2>Storage, retention and access</h2>
+  <p>Content, metadata, publishing records and operational logs are stored in our local project and service-provider systems to run and troubleshoot the workflow and prevent duplicate actions. Local integration secrets are kept outside the public website and source repository. Hosted OAuth credentials and provider-side records are handled by the relevant service provider. Disconnecting an account does not automatically erase existing logs, backups or published content; removal can be requested as described below.</p>
+
+  <h2>Revoking access and requesting deletion</h2>
+  <p>The account operator can revoke Google access through <a href="https://myaccount.google.com/connections">Google Account connections</a>, or use the equivalent connected-app controls on another platform. Revocation prevents further authorized access but does not automatically remove already published videos or posts. Contact <a href="mailto:david.tian@gmail.com">david.tian@gmail.com</a> to request disconnection or deletion of credentials, cached API data or operational records held by us, or to ask about records held by an integration provider. Provider-held data is also subject to that provider's deletion procedures and retention policies.</p>
+
+  <h2>This public website</h2>
+  <p>This static website is hosted on GitHub Pages. GitHub may process standard web-request information under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Viewing our content on a social platform is subject to that platform's own privacy practices.</p>
+
+  <h2>Contact and updates</h2>
+  <p>Questions and privacy requests: <a href="mailto:david.tian@gmail.com">david.tian@gmail.com</a>. We update this page when our practices change and show the revision date above.</p>
+</main>
+</body>
+</html>
